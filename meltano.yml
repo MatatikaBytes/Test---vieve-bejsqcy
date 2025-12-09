@@ -1,0 +1,7 @@
+version: 1
+default_environment: dev
+project_id: eaae57c3-78c6-491b-b91c-7c9f9634c57b
+environments:
+- name: dev
+- name: staging
+- name: prod
