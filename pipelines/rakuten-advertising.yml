@@ -1,0 +1,8 @@
+version: pipelines/v0.1
+label: Rakuten Advertising
+timeout: 0
+max_retries: 0
+data_components:
+- tap-rakuten
+- Warehouse
+- dbt
