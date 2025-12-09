@@ -10,6 +10,12 @@ plugins:
   - name: tap-tiktok
     variant: matatika
     pip_url: git+https://github.com/Matatika/tap-tiktok.git@v1.0.0
+  - name: tap-pinterest-ads
+    variant: gthesheep
+    pip_url: git+https://github.com/gthesheep/tap-pinterest-ads.git
+  - name: tap-rakuten
+    variant: chrisgoddard
+    pip_url: git+https://github.com/chrisgoddard/tap-rakuten.git
   loaders:
   - name: target-postgres
     variant: matatika

@@ -1,0 +1,17 @@
+{
+  "plugin_type": "extractors",
+  "name": "tap-rakuten",
+  "namespace": "tap_rakuten",
+  "variant": "chrisgoddard",
+  "label": "Rakuten Advertising",
+  "docs": "https://www.matatika.com/data-details/tap-rakuten/",
+  "repo": "https://github.com/chrisgoddard/tap-rakuten",
+  "pip_url": "git+https://github.com/chrisgoddard/tap-rakuten.git",
+  "description": "Rakuten Advertising is an advertising platform that connects brands with customers through personalized marketing solutions.\n\nRakuten Advertising provides a range of marketing solutions to help brands connect with their target audience and drive sales. Their platform offers personalized advertising options, including display ads, native ads, and influencer marketing. They also provide data-driven insights and analytics to help brands optimize their campaigns and improve their ROI. With a global network of publishers and partners, Rakuten Advertising helps brands reach customers across multiple channels and devices, delivering relevant and engaging content that drives conversions.",
+  "logo_url": "/assets/logos/extractors/rakuten.png",
+  "capabilities": [
+    "discover",
+    "state",
+    "catalog"
+  ]
+}
